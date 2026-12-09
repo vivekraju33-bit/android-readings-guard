@@ -1,5 +1,7 @@
 # android-readings-guard
 
+Maintained by Vivek Raju P (CookieeJar Technologies)
+
 Keep background readings going on Android phones that stop background apps.
 
 Many phones (OnePlus, OPPO, realme, vivo, iQOO, Xiaomi, Redmi, POCO, Honor, Huawei) stop an app's foreground service to save power, even with a notification showing. Any app that records something over time (battery, steps, location, sensors, network use) then gets **silent gaps** that last until the person opens the app again.
